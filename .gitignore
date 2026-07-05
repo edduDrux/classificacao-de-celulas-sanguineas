@@ -1,0 +1,28 @@
+# === Dataset (baixado do Kaggle — NÃO versionar, são milhares de imagens) ===
+data/
+
+# === Modelos treinados (regeneráveis rodando o notebook) ===
+# Se quiser incluir os pesos no repo para a apresentação, comente a linha abaixo.
+modelo/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# === Ambientes virtuais ===
+.venv/
+venv/
+env/
+
+# === Gradio (arquivos temporários da interface) ===
+flagged/
+gradio_cached_examples/
+*.db
+
+# === Editor / SO ===
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
